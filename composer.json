@@ -31,6 +31,7 @@
         "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential": { "status": "deprecated", "replaced-by": "se7enxweb/sevenx_paypal" },
         "exponential-extension-name": "ezpaypal",
         "ezpublish-legacy-extension-name": "ezpaypal"
     }
